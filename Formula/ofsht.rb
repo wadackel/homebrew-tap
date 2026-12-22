@@ -10,13 +10,13 @@ class Ofsht < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/wadackel/ofsht/releases/download/v0.8.1/ofsht-aarch64-apple-darwin.tar.gz"
-      sha256 "ebbd452dc91f927a0950824c7202aa87b27f367a6899e447a269f22ed5d320b6"
+      url "https://github.com/wadackel/ofsht/releases/download/v0.8.2/ofsht-aarch64-apple-darwin.tar.gz"
+      sha256 "237452341690f25780850c834f8842dc19dc1209339fdb88db0e76ab0f7ecd68"
     end
 
     on_intel do
-      url "https://github.com/wadackel/ofsht/releases/download/v0.8.1/ofsht-x86_64-apple-darwin.tar.gz"
-      sha256 "c3694f925c1cfdf5570e5453194fac02ba7079f804f35b871e5f0f4bcd274e3d"
+      url "https://github.com/wadackel/ofsht/releases/download/v0.8.2/ofsht-x86_64-apple-darwin.tar.gz"
+      sha256 "fe3d2257d4b9c70dc37e70ce3cc16d09a77d33202af5f369e084917236fd2ddb"
     end
   end
 
